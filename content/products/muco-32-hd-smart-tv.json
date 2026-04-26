@@ -1,0 +1,10 @@
+{
+  "title": "32\" HD Smart LED TV",
+  "product_id": "tv-32-smart",
+  "category": "Smart TV",
+  "badge": "Popular",
+  "image": "/assets/images/tv-product.png",
+  "description": "Built-in Wi-Fi, app store access, and streaming-ready. The sweet spot for value-conscious buyers.",
+  "features": ["HD Ready", "Android TV", "Wi-Fi", "20W Speakers"],
+  "order": 2
+}

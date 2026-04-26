@@ -1,0 +1,43 @@
+{
+  "header": {
+    "label": "Our Edge",
+    "title": "Why Choose Muco?",
+    "subtitle": "The competitive advantages that make Muco the smarter choice for distributors, retailers, and marketplace sellers."
+  },
+  "usp_cards": [
+    { "number": "01", "title": "Factory-Direct Pricing", "description": "We eliminate middlemen and keep our supply chain lean — better margins on every unit you sell." },
+    { "number": "02", "title": "Made in India, for India", "description": "Designed for Indian voltage, climate, and consumer preferences. Supporting Make in India." },
+    { "number": "03", "title": "BIS Certified Range", "description": "100% of our products carry BIS certification. No corners cut on compliance." },
+    { "number": "04", "title": "Marketplace Ready", "description": "Already listed on Amazon & Flipkart. We provide catalog content, images, and listing support." },
+    { "number": "05", "title": "Flexible MOQs", "description": "From 50 to 5,000 units — flexible minimum orders for businesses of every size." },
+    { "number": "06", "title": "Pan-India Service", "description": "After-sales support across 28+ states with quick warranty turnaround." }
+  ],
+  "pricing": {
+    "label": "Competitive Edge",
+    "title": "Better Margins, Better Business",
+    "description": "Our direct-to-partner model means factory prices — not inflated brand premiums.",
+    "checklist": [
+      "Transparent, no-hidden-cost pricing",
+      "Volume-based tiered discounts",
+      "Marketing & promotional support",
+      "Co-branded display material available"
+    ]
+  },
+  "quality": {
+    "label": "Quality Assurance",
+    "title": "Certified. Tested. Trusted.",
+    "description": "Rigorous multi-stage quality process before products reach your warehouse.",
+    "checklist": [
+      "100% BIS-certified for Indian standards",
+      "48-hour burn-in testing on all TV panels",
+      "Copper condensers & anti-corrosion coats on ACs",
+      "Voltage-surge protection in every unit"
+    ]
+  },
+  "timeline": [
+    { "step": 1, "title": "Submit Your Inquiry", "description": "Fill out the bulk inquiry form with your business details and volume estimates." },
+    { "step": 2, "title": "Receive Custom Quote", "description": "Get a tailored price list within 24 hours with volume discounts." },
+    { "step": 3, "title": "Sample & Testing", "description": "Order samples to verify quality in your market." },
+    { "step": 4, "title": "Start Selling", "description": "Place your first bulk order. We handle logistics and provide marketing collateral." }
+  ]
+}

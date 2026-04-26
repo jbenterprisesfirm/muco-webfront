@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "badge": "🇮🇳 Proudly Made in India",
+    "heading_1": "Premium Electronics,",
+    "heading_highlight": "Honest Prices.",
+    "description": "Muco delivers high-quality televisions and air conditioners designed for the Indian market — at prices that make sense for bulk buyers and distributors.",
+    "cta_primary": "Bulk Inquiry →",
+    "cta_secondary": "View Products"
+  },
+  "hero_stats": [
+    { "value": "500", "suffix": "+", "label": "B2B Partners" },
+    { "value": "15", "suffix": "+", "label": "Product SKUs" },
+    { "value": "Pan", "suffix": "-India", "label": "Distribution Network" }
+  ],
+  "products_section": {
+    "label": "Our Products",
+    "title": "Built for Performance, Priced for Value",
+    "subtitle": "From smart TVs to energy-efficient ACs, Muco products are engineered to deliver reliable performance across Indian homes and businesses."
+  },
+  "why_muco": {
+    "label": "Why Muco",
+    "title": "The Smarter Choice for B2B Partners"
+  },
+  "why_muco_cards": [
+    { "icon": "💰", "title": "Best-in-Class Pricing", "description": "Direct-from-factory pricing eliminates middlemen, giving you the best margins in the market." },
+    { "icon": "🏭", "title": "Made in India", "description": "Proudly manufactured in India with robust quality controls meeting BIS certification standards." },
+    { "icon": "🤝", "title": "B2B Focused", "description": "Dedicated account managers, flexible MOQs, and tailored solutions for distributors and marketplace sellers." },
+    { "icon": "🛡️", "title": "Reliable Support", "description": "Pan-India service network with comprehensive warranty coverage and responsive after-sales support." }
+  ],
+  "stats": [
+    { "value": "500", "suffix": "+", "label": "B2B Partners" },
+    { "value": "50K", "suffix": "+", "label": "Units Delivered" },
+    { "value": "100", "suffix": "%", "label": "BIS Certified Range" },
+    { "value": "28", "suffix": "+", "label": "States Covered" }
+  ],
+  "cta": {
+    "label": "Ready to Partner?",
+    "title": "Start Your Bulk Order Today",
+    "description": "Whether you're a distributor, retailer, or marketplace seller — we have competitive pricing and dedicated support tailored for your business.",
+    "button_text": "Get a Quote →"
+  }
+}

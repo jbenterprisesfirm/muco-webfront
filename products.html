@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-cms-page="products">
 
   <!-- ===== NAVIGATION ===== -->
   <nav class="navbar scrolled" id="navbar">
@@ -52,7 +52,7 @@
         <h2 class="section-title">LED &amp; Smart TV Range</h2>
         <p class="section-subtitle mx-auto">From budget-friendly LED TVs to feature-rich smart TVs — every model delivers vivid picture quality and long-lasting performance.</p>
       </div>
-      <div class="grid-3 reveal">
+      <div class="grid-3 reveal" data-cms-products="television" data-cms-template="product-card-tpl">
         <!-- Product 1 -->
         <div class="product-card" data-product-id="tv-24-hd">
           <div class="product-card-image">
@@ -173,7 +173,7 @@
         <h2 class="section-title">Split AC Range</h2>
         <p class="section-subtitle mx-auto">Powerful cooling built for Indian summers. Energy-efficient compressors, copper condensers, and anti-corrosion coatings come standard.</p>
       </div>
-      <div class="grid-3 reveal">
+      <div class="grid-3 reveal" data-cms-products="ac" data-cms-template="product-card-tpl">
         <!-- AC 1 -->
         <div class="product-card" data-product-id="ac-1ton-3star">
           <div class="product-card-image">
@@ -304,7 +304,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="nav-logo">MU<span>CO</span></a>
-          <p>Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises. Serving distributors, retailers, and marketplaces nationwide.</p>
+          <p data-cms-site="footer_text">Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises. Serving distributors, retailers, and marketplaces nationwide.</p>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
@@ -362,5 +362,24 @@
     }, { threshold: 0.15 });
     revealElements.forEach(el => revealObserver.observe(el));
   </script>
+
+  <!-- Product card template for CMS dynamic rendering -->
+  <template id="product-card-tpl">
+    <div class="product-card">
+      <div class="product-card-image">
+        <span class="product-badge" data-cms-badge></span>
+        <img data-cms-field="image" src="" alt="" loading="lazy">
+      </div>
+      <div class="product-card-body">
+        <span class="product-category" data-cms-field="category"></span>
+        <h3 data-cms-field="title"></h3>
+        <p data-cms-field="description"></p>
+        <div class="product-features" data-cms-features="features"></div>
+        <a href="contact.html" class="btn btn-outline-dark">Get Bulk Price →</a>
+      </div>
+    </div>
+  </template>
+
+  <script src="js/data-loader.js" defer></script>
 </body>
 </html>

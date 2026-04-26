@@ -1,0 +1,10 @@
+{
+  "title": "55\" 4K Ultra HD Smart TV",
+  "product_id": "tv-55-4k",
+  "category": "Smart TV",
+  "badge": "Premium",
+  "image": "/assets/images/tv-product.png",
+  "description": "Our flagship television with MEMC technology, Dolby Vision & Atmos, and a sleek metal frame.",
+  "features": ["4K UHD", "Dolby Vision", "MEMC", "Metal Frame"],
+  "order": 5
+}

@@ -1,0 +1,10 @@
+{
+  "title": "2.0 Ton — 5★ Inverter AC",
+  "product_id": "ac-2ton-5star-inverter",
+  "category": "Inverter AC",
+  "badge": "New",
+  "image": "/assets/images/ac-product.png",
+  "description": "Our most powerful inverter AC. 4-way air swing, PM2.5 filter, and ultra-silent operation.",
+  "features": ["2.0 Ton", "5-Star", "Inverter", "PM2.5 Filter"],
+  "order": 12
+}

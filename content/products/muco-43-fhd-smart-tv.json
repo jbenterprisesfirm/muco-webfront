@@ -1,0 +1,10 @@
+{
+  "title": "43\" Full HD Smart TV",
+  "product_id": "tv-43-fhd",
+  "category": "Smart TV",
+  "badge": "Best Seller",
+  "image": "/assets/images/tv-product.png",
+  "description": "Immersive Full HD viewing with powerful speakers and smart apps. Ideal for living rooms.",
+  "features": ["Full HD 1080p", "Android 11", "Bluetooth 5.0"],
+  "order": 3
+}

@@ -1,0 +1,10 @@
+{
+  "title": "40\" Full HD LED TV",
+  "product_id": "tv-40-fhd",
+  "category": "LED TV",
+  "badge": "",
+  "image": "/assets/images/tv-product.png",
+  "description": "Non-smart Full HD option for customers who want a simple, reliable, big-screen TV.",
+  "features": ["Full HD", "A+ Panel", "USB Play"],
+  "order": 6
+}

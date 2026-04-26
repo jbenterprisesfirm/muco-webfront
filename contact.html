@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-cms-page="contact">
   <nav class="navbar scrolled" id="navbar">
     <div class="container">
       <a href="index.html" class="nav-logo">MU<span>CO</span></a>
@@ -33,9 +33,9 @@
       <div class="breadcrumb">
         <a href="index.html">Home</a><span>/</span><span class="current">Contact</span>
       </div>
-      <span class="section-label">Get in Touch</span>
-      <h1>Contact Us</h1>
-      <p>Ready to partner with Muco? Fill out the form below and our B2B team will respond within 24 hours.</p>
+      <span class="section-label" data-cms="header.label">Get in Touch</span>
+      <h1 data-cms="header.title">Contact Us</h1>
+      <p data-cms="header.subtitle">Ready to partner with Muco? Fill out the form below and our B2B team will respond within 24 hours.</p>
     </div>
   </header>
 
@@ -44,8 +44,8 @@
       <div class="grid-2 reveal" style="gap:var(--space-12);">
         <!-- Form -->
         <div class="contact-form">
-          <h2 style="margin-bottom:var(--space-2);">Bulk Inquiry Form</h2>
-          <p style="margin-bottom:var(--space-8);">Share your requirements and we'll get back with a custom quote.</p>
+          <h2 style="margin-bottom:var(--space-2);" data-cms="form.title">Bulk Inquiry Form</h2>
+          <p style="margin-bottom:var(--space-8);" data-cms="form.subtitle">Share your requirements and we'll get back with a custom quote.</p>
           <form id="contactForm" action="#" method="post">
             <div class="form-row">
               <div class="form-group">
@@ -98,21 +98,21 @@
         <!-- Info Card -->
         <div class="contact-info-card">
           <div>
-            <h3>Let's Talk Business</h3>
-            <p>We're here to help you find the right products at the right price for your market.</p>
+            <h3 data-cms="info_card.heading">Let's Talk Business</h3>
+            <p data-cms="info_card.description">We're here to help you find the right products at the right price for your market.</p>
           </div>
           <div class="contact-detail">
             <div class="contact-detail-icon">📧</div>
             <div>
               <h4>Email</h4>
-              <p>info@muco.in</p>
+              <p data-cms-site="email">info@muco.in</p>
             </div>
           </div>
           <div class="contact-detail">
             <div class="contact-detail-icon">📞</div>
             <div>
               <h4>Phone</h4>
-              <p>+91 12345 67890</p>
+              <p data-cms-site="phone">+91 12345 67890</p>
             </div>
           </div>
           <div class="contact-detail">
@@ -126,7 +126,7 @@
             <div class="contact-detail-icon">⏰</div>
             <div>
               <h4>Business Hours</h4>
-              <p>Mon – Sat: 10:00 AM – 7:00 PM IST</p>
+              <p data-cms-site="business_hours">Mon – Sat: 10:00 AM – 7:00 PM IST</p>
             </div>
           </div>
           <div style="margin-top:auto;padding-top:var(--space-6);border-top:1px solid rgba(255,255,255,0.1);">
@@ -143,9 +143,9 @@
 
   <section class="cta-banner" id="cta">
     <div class="container reveal">
-      <h2>Prefer a Quick Call?</h2>
-      <p>Our B2B team is available Mon–Sat, 10 AM – 7 PM IST. Call us directly for immediate assistance.</p>
-      <a href="tel:+911234567890" class="btn btn-lg">Call +91 12345 67890</a>
+      <h2 data-cms="cta.title">Prefer a Quick Call?</h2>
+      <p data-cms="cta.description">Our B2B team is available Mon–Sat, 10 AM – 7 PM IST. Call us directly for immediate assistance.</p>
+      <a href="tel:+911234567890" class="btn btn-lg" data-cms="cta.button_text">Call +91 12345 67890</a>
     </div>
   </section>
 
@@ -154,7 +154,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="nav-logo">MU<span>CO</span></a>
-          <p>Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises.</p>
+          <p data-cms-site="footer_text">Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises.</p>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
@@ -216,5 +216,6 @@
     }, { threshold: 0.15 });
     revealEls.forEach(el => obs.observe(el));
   </script>
+  <script src="js/data-loader.js" defer></script>
 </body>
 </html>

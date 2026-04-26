@@ -1,0 +1,10 @@
+{
+  "title": "50\" 4K Ultra HD Smart TV",
+  "product_id": "tv-50-4k",
+  "category": "Smart TV",
+  "badge": "",
+  "image": "/assets/images/tv-product.png",
+  "description": "Stunning 4K resolution with HDR10 support. Frameless bezel design for a premium look.",
+  "features": ["4K UHD", "HDR10", "Frameless", "Dolby Audio"],
+  "order": 4
+}

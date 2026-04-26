@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-cms-page="usp">
   <nav class="navbar scrolled" id="navbar">
     <div class="container">
       <a href="index.html" class="nav-logo">MU<span>CO</span></a>
@@ -33,9 +33,9 @@
       <div class="breadcrumb">
         <a href="index.html">Home</a><span>/</span><span class="current">Why Muco</span>
       </div>
-      <span class="section-label">Our Edge</span>
-      <h1>Why Choose Muco?</h1>
-      <p>The competitive advantages that make Muco the smarter choice for distributors, retailers, and marketplace sellers.</p>
+      <span class="section-label" data-cms="header.label">Our Edge</span>
+      <h1 data-cms="header.title">Why Choose Muco?</h1>
+      <p data-cms="header.subtitle">The competitive advantages that make Muco the smarter choice for distributors, retailers, and marketplace sellers.</p>
     </div>
   </header>
 
@@ -84,9 +84,9 @@
     <div class="container">
       <div class="feature-split reveal">
         <div class="feature-text">
-          <span class="section-label">Competitive Edge</span>
-          <h2>Better Margins, Better Business</h2>
-          <p>Our direct-to-partner model means factory prices — not inflated brand premiums.</p>
+          <span class="section-label" data-cms="pricing.label">Competitive Edge</span>
+          <h2 data-cms="pricing.title">Better Margins, Better Business</h2>
+          <p data-cms="pricing.description">Our direct-to-partner model means factory prices — not inflated brand premiums.</p>
           <div class="feature-list">
             <div class="feature-list-item">
               <span class="feature-list-icon">✓</span>
@@ -118,9 +118,9 @@
     <div class="container">
       <div class="feature-split reverse reveal">
         <div class="feature-text">
-          <span class="section-label">Quality Assurance</span>
-          <h2>Certified. Tested. Trusted.</h2>
-          <p>Rigorous multi-stage quality process before products reach your warehouse.</p>
+          <span class="section-label" data-cms="quality.label">Quality Assurance</span>
+          <h2 data-cms="quality.title">Certified. Tested. Trusted.</h2>
+          <p data-cms="quality.description">Rigorous multi-stage quality process before products reach your warehouse.</p>
           <div class="feature-list">
             <div class="feature-list-item">
               <span class="feature-list-icon">✓</span>
@@ -202,7 +202,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="nav-logo">MU<span>CO</span></a>
-          <p>Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises.</p>
+          <p data-cms-site="footer_text">Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises.</p>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
@@ -250,5 +250,6 @@
     }, { threshold: 0.15 });
     revealEls.forEach(el => obs.observe(el));
   </script>
+  <script src="js/data-loader.js" defer></script>
 </body>
 </html>

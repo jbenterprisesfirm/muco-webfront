@@ -9,8 +9,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
-<body>
+<body data-cms-page="home">
 
   <!-- ===== NAVIGATION ===== -->
   <nav class="navbar transparent" id="navbar">
@@ -38,9 +39,9 @@
     <div class="hero-shape hero-shape-2"></div>
     <div class="container">
       <div class="hero-content">
-        <span class="section-label">🇮🇳 Proudly Made in India</span>
-        <h1>Premium Electronics,<br><span class="highlight">Honest Prices.</span></h1>
-        <p>Muco delivers high-quality televisions and air conditioners designed for the Indian market — at prices that make sense for bulk buyers and distributors.</p>
+        <span class="section-label" data-cms="hero.badge">🇮🇳 Proudly Made in India</span>
+        <h1><span data-cms="hero.heading_1">Premium Electronics,</span><br><span class="highlight" data-cms="hero.heading_highlight">Honest Prices.</span></h1>
+        <p data-cms="hero.description">Muco delivers high-quality televisions and air conditioners designed for the Indian market — at prices that make sense for bulk buyers and distributors.</p>
         <div class="hero-actions">
           <a href="contact.html" class="btn btn-primary btn-lg">Bulk Inquiry →</a>
           <a href="products.html" class="btn btn-outline btn-lg">View Products</a>
@@ -67,9 +68,9 @@
   <section class="section" id="featured-products">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-label">Our Products</span>
-        <h2 class="section-title">Built for Performance,<br>Priced for Value</h2>
-        <p class="section-subtitle mx-auto">From smart TVs to energy-efficient ACs, Muco products are engineered to deliver reliable performance across Indian homes and businesses.</p>
+        <span class="section-label" data-cms="products_section.label">Our Products</span>
+        <h2 class="section-title" data-cms="products_section.title">Built for Performance, Priced for Value</h2>
+        <p class="section-subtitle mx-auto" data-cms="products_section.subtitle">From smart TVs to energy-efficient ACs, Muco products are engineered to deliver reliable performance across Indian homes and businesses.</p>
       </div>
       <div class="grid-2 reveal">
         <!-- TV Card -->
@@ -176,10 +177,10 @@
   <!-- ===== CTA BANNER ===== -->
   <section class="cta-banner" id="cta">
     <div class="container reveal">
-      <span class="section-label" style="color: rgba(255,255,255,0.8);">Ready to Partner?</span>
-      <h2>Start Your Bulk Order Today</h2>
-      <p>Whether you're a distributor, retailer, or marketplace seller — we have competitive pricing and dedicated support tailored for your business.</p>
-      <a href="contact.html" class="btn btn-lg">Get a Quote →</a>
+      <span class="section-label" style="color: rgba(255,255,255,0.8);" data-cms="cta.label">Ready to Partner?</span>
+      <h2 data-cms="cta.title">Start Your Bulk Order Today</h2>
+      <p data-cms="cta.description">Whether you're a distributor, retailer, or marketplace seller — we have competitive pricing and dedicated support tailored for your business.</p>
+      <a href="contact.html" class="btn btn-lg" data-cms="cta.button_text">Get a Quote →</a>
     </div>
   </section>
 
@@ -189,7 +190,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="nav-logo">MU<span>CO</span></a>
-          <p>Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises. Serving distributors, retailers, and marketplaces nationwide.</p>
+          <p data-cms-site="footer_text">Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises. Serving distributors, retailers, and marketplaces nationwide.</p>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
@@ -264,6 +265,18 @@
     }, { threshold: 0.15 });
 
     revealElements.forEach(el => revealObserver.observe(el));
+  </script>
+  <script src="js/data-loader.js" defer></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
   </script>
 </body>
 </html>

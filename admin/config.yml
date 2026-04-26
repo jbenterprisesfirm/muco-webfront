@@ -1,0 +1,333 @@
+# =============================================================
+# Decap CMS Configuration — Muco Website
+# =============================================================
+# For local development:
+#   1. Run: npx decap-server
+#   2. Run: python3 -m http.server 8080  (or your dev server)
+#   3. Visit: http://localhost:8080/admin/
+# =============================================================
+
+# --- Backend ---
+# Uses Netlify Git Gateway (Netlify Identity for auth).
+# For local dev, local_backend: true bypasses auth entirely.
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: "Create {{collection}} — {{slug}}"
+    update: "Update {{collection}} — {{slug}}"
+    delete: "Delete {{collection}} — {{slug}}"
+    uploadMedia: "Upload media — {{path}}"
+    deleteMedia: "Delete media — {{path}}"
+
+# Enable local backend for development (run: npx decap-server)
+local_backend: true
+
+# --- Media ---
+media_folder: "assets/images/uploads"
+public_folder: "/assets/images/uploads"
+
+# --- Site ---
+site_url: "https://muco.in"
+display_url: "https://muco.in"
+logo:
+  src: "/assets/images/hero-bg.png"
+
+# --- Slug ---
+slug:
+  encoding: "ascii"
+  clean_accents: true
+
+# =============================================================
+# COLLECTIONS
+# =============================================================
+
+collections:
+
+  # -----------------------------------------------------------
+  # SITE SETTINGS (single file)
+  # -----------------------------------------------------------
+  - name: "settings"
+    label: "⚙️ Site Settings"
+    description: "Global site settings — company info, contact details, social links"
+    files:
+      - name: "site"
+        label: "Company & Contact Info"
+        file: "content/settings/site.json"
+        format: "json"
+        fields:
+          - label: "Brand Name"
+            name: "brand_name"
+            widget: "string"
+            default: "Muco"
+          - label: "Legal Name"
+            name: "legal_name"
+            widget: "string"
+            default: "J. B. Enterprises"
+          - label: "Tagline"
+            name: "tagline"
+            widget: "string"
+          - label: "Email"
+            name: "email"
+            widget: "string"
+          - label: "Phone"
+            name: "phone"
+            widget: "string"
+          - label: "Address"
+            name: "address"
+            widget: "object"
+            fields:
+              - { label: "Line 1", name: "line1", widget: "string" }
+              - { label: "City", name: "city", widget: "string" }
+              - { label: "State", name: "state", widget: "string" }
+              - { label: "Country", name: "country", widget: "string" }
+          - label: "Business Hours"
+            name: "business_hours"
+            widget: "string"
+          - label: "Footer Text"
+            name: "footer_text"
+            widget: "string"
+
+  # -----------------------------------------------------------
+  # PAGES (file collection — one file per page)
+  # -----------------------------------------------------------
+  - name: "pages"
+    label: "📄 Pages"
+    description: "Edit content for each page of the website"
+    files:
+
+      # --- HOME PAGE ---
+      - name: "home"
+        label: "Home Page"
+        file: "content/pages/home.json"
+        format: "json"
+        fields:
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Badge Text", name: "badge", widget: "string" }
+              - { label: "Heading Line 1", name: "heading_1", widget: "string" }
+              - { label: "Heading Highlight", name: "heading_highlight", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "CTA Primary Text", name: "cta_primary", widget: "string" }
+              - { label: "CTA Secondary Text", name: "cta_secondary", widget: "string" }
+          - label: "Hero Stats"
+            name: "hero_stats"
+            widget: "list"
+            fields:
+              - { label: "Value", name: "value", widget: "string" }
+              - { label: "Suffix", name: "suffix", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+          - label: "Products Section"
+            name: "products_section"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "text" }
+          - label: "Why Muco Section"
+            name: "why_muco"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+          - label: "Why Muco Cards"
+            name: "why_muco_cards"
+            widget: "list"
+            fields:
+              - { label: "Icon", name: "icon", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Stats Bar"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Value", name: "value", widget: "string" }
+              - { label: "Suffix", name: "suffix", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+          - label: "CTA Banner"
+            name: "cta"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Button Text", name: "button_text", widget: "string" }
+
+      # --- ABOUT PAGE ---
+      - name: "about"
+        label: "About Page"
+        file: "content/pages/about.json"
+        format: "json"
+        fields:
+          - label: "Page Header"
+            name: "header"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "text" }
+          - label: "Story Section"
+            name: "story"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Paragraph 1", name: "para_1", widget: "text" }
+              - { label: "Paragraph 2", name: "para_2", widget: "text" }
+              - { label: "Checklist Items", name: "checklist", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+          - label: "Mission"
+            name: "mission"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Vision"
+            name: "vision"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Values"
+            name: "values"
+            widget: "list"
+            fields:
+              - { label: "Icon", name: "icon", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+
+      # --- USP PAGE ---
+      - name: "usp"
+        label: "Why Muco (USP) Page"
+        file: "content/pages/usp.json"
+        format: "json"
+        fields:
+          - label: "Page Header"
+            name: "header"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "text" }
+          - label: "USP Cards"
+            name: "usp_cards"
+            widget: "list"
+            fields:
+              - { label: "Number", name: "number", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Pricing Section"
+            name: "pricing"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Checklist", name: "checklist", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+          - label: "Quality Section"
+            name: "quality"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Checklist", name: "checklist", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+          - label: "Partner Timeline Steps"
+            name: "timeline"
+            widget: "list"
+            fields:
+              - { label: "Step Number", name: "step", widget: "number" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+
+      # --- CONTACT PAGE ---
+      - name: "contact"
+        label: "Contact Page"
+        file: "content/pages/contact.json"
+        format: "json"
+        fields:
+          - label: "Page Header"
+            name: "header"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "text" }
+          - label: "Form Section"
+            name: "form"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string" }
+          - label: "Info Card"
+            name: "info_card"
+            widget: "object"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Description", name: "description", widget: "string" }
+          - label: "CTA Banner"
+            name: "cta"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Button Text", name: "button_text", widget: "string" }
+
+  # -----------------------------------------------------------
+  # PRODUCTS (folder collection — one JSON file per product)
+  # -----------------------------------------------------------
+  - name: "products"
+    label: "📦 Products"
+    label_singular: "Product"
+    description: "Manage the product catalog — TVs and Air Conditioners"
+    folder: "content/products"
+    create: true
+    format: "json"
+    slug: "{{slug}}"
+    identifier_field: "title"
+    sortable_fields: ["title", "category", "badge"]
+    summary: "{{category}} — {{title}}"
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+        hint: "Product display name, e.g. '32\" HD Smart LED TV'"
+      - label: "Product ID"
+        name: "product_id"
+        widget: "string"
+        hint: "Unique slug, e.g. 'tv-32-smart'"
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "LED TV", value: "LED TV" }
+          - { label: "Smart TV", value: "Smart TV" }
+          - { label: "Split AC", value: "Split AC" }
+          - { label: "Inverter AC", value: "Inverter AC" }
+      - label: "Badge"
+        name: "badge"
+        widget: "string"
+        required: false
+        hint: "Optional tag like 'Best Seller', 'New', 'Popular', 'Premium'"
+      - label: "Product Image"
+        name: "image"
+        widget: "image"
+        required: false
+        hint: "Product photo. Leave blank to use category default."
+      - label: "Description"
+        name: "description"
+        widget: "text"
+      - label: "Features"
+        name: "features"
+        widget: "list"
+        field:
+          label: "Feature"
+          name: "feature"
+          widget: "string"
+        hint: "Short feature tags, e.g. 'HD Ready', 'Inverter', '5-Star'"
+      - label: "Display Order"
+        name: "order"
+        widget: "number"
+        default: 10
+        hint: "Lower numbers appear first"

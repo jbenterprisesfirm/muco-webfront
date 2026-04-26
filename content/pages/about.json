@@ -1,0 +1,31 @@
+{
+  "header": {
+    "label": "Our Story",
+    "title": "About Muco",
+    "subtitle": "A trusted name in affordable consumer electronics, backed by J. B. Enterprises' commitment to quality and value."
+  },
+  "story": {
+    "label": "Who We Are",
+    "title": "Built on Trust, Driven by Value",
+    "para_1": "Muco is a consumer electronics brand by J. B. Enterprises, focused on making quality televisions and air conditioners accessible to every Indian household — without the premium price tag.",
+    "para_2": "We work directly with manufacturing partners to ensure strict quality controls while keeping costs low. Our products are designed for the Indian market, tested for Indian conditions, and backed by pan-India service support.",
+    "checklist": [
+      "Registered under J. B. Enterprises with BIS-certified product range",
+      "Available on Amazon, Flipkart, and through distributor partners",
+      "Focused on B2B partnerships with flexible, scalable supply"
+    ]
+  },
+  "mission": {
+    "title": "Our Mission",
+    "description": "To democratize access to quality consumer electronics by delivering products that meet international standards at price points that work for every Indian household and business."
+  },
+  "vision": {
+    "title": "Our Vision",
+    "description": "To become India's most trusted value electronics brand — recognized for quality, affordability, and an unshakeable commitment to our B2B partners' growth and success."
+  },
+  "values": [
+    { "icon": "⚡", "title": "Quality First", "description": "Every product passes rigorous quality inspections before shipping. We don't compromise on components, assembly, or testing — ever." },
+    { "icon": "🏷️", "title": "Honest Pricing", "description": "No inflated MRPs, no gimmick discounts. We believe in fair pricing that respects both the buyer and the end consumer." },
+    { "icon": "🤝", "title": "Partner Growth", "description": "Our success is measured by our partners' success. We provide marketing support, competitive margins, and reliable supply chains." }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "24\" HD Ready LED TV",
+  "product_id": "tv-24-hd",
+  "category": "LED TV",
+  "badge": "",
+  "image": "/assets/images/tv-product.png",
+  "description": "Compact, perfect for bedrooms and kitchens. Bright display with wide viewing angles.",
+  "features": ["HD Ready", "A+ Panel", "HDMI × 2"],
+  "order": 1
+}

@@ -1,0 +1,10 @@
+{
+  "title": "1.5 Ton — 5★ Inverter AC",
+  "product_id": "ac-1.5ton-5star-inverter",
+  "category": "Inverter AC",
+  "badge": "Premium",
+  "image": "/assets/images/ac-product.png",
+  "description": "Maximum energy savings with variable-speed compressor. Whisper-quiet operation and fast cooling.",
+  "features": ["1.5 Ton", "5-Star", "Inverter", "R32 Gas"],
+  "order": 9
+}

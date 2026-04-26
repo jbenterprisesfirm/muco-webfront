@@ -1,0 +1,20 @@
+{
+  "header": {
+    "label": "Get in Touch",
+    "title": "Contact Us",
+    "subtitle": "Ready to partner with Muco? Fill out the form below and our B2B team will respond within 24 hours."
+  },
+  "form": {
+    "title": "Bulk Inquiry Form",
+    "subtitle": "Share your requirements and we'll get back with a custom quote."
+  },
+  "info_card": {
+    "heading": "Let's Talk Business",
+    "description": "We're here to help you find the right products at the right price for your market."
+  },
+  "cta": {
+    "title": "Prefer a Quick Call?",
+    "description": "Our B2B team is available Mon–Sat, 10 AM – 7 PM IST. Call us directly for immediate assistance.",
+    "button_text": "Call +91 12345 67890"
+  }
+}
