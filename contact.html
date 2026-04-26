@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Muco — Bulk Inquiry &amp; Business Partnerships</title>
+  <meta name="description" content="Get in touch with Muco for bulk pricing, distributor partnerships, and business inquiries. Quick response guaranteed within 24 hours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">MU<span>CO</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="usp.html">Why Muco</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="btn btn-primary nav-cta">Bulk Inquiry</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a><span>/</span><span class="current">Contact</span>
+      </div>
+      <span class="section-label">Get in Touch</span>
+      <h1>Contact Us</h1>
+      <p>Ready to partner with Muco? Fill out the form below and our B2B team will respond within 24 hours.</p>
+    </div>
+  </header>
+
+  <section class="section" id="contact-section">
+    <div class="container">
+      <div class="grid-2 reveal" style="gap:var(--space-12);">
+        <!-- Form -->
+        <div class="contact-form">
+          <h2 style="margin-bottom:var(--space-2);">Bulk Inquiry Form</h2>
+          <p style="margin-bottom:var(--space-8);">Share your requirements and we'll get back with a custom quote.</p>
+          <form id="contactForm" action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="companyName">Company Name *</label>
+                <input type="text" id="companyName" name="companyName" placeholder="Your company" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="you@company.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="businessType">Business Type</label>
+              <select id="businessType" name="businessType">
+                <option value="">Select your business type</option>
+                <option value="distributor">Distributor</option>
+                <option value="retailer">Retailer</option>
+                <option value="marketplace-seller">Marketplace Seller (Amazon/Flipkart)</option>
+                <option value="institutional">Institutional Buyer</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="productInterest">Product Interest</label>
+              <select id="productInterest" name="productInterest">
+                <option value="">Select product category</option>
+                <option value="led-tv">LED Televisions</option>
+                <option value="smart-tv">Smart TVs</option>
+                <option value="split-ac">Split Air Conditioners</option>
+                <option value="all">All Products</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Requirements</label>
+              <textarea id="message" name="message" placeholder="Tell us about your volume requirements, target market, and any specific needs..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" id="submitBtn" style="width:100%;">Submit Bulk Inquiry →</button>
+          </form>
+        </div>
+        <!-- Info Card -->
+        <div class="contact-info-card">
+          <div>
+            <h3>Let's Talk Business</h3>
+            <p>We're here to help you find the right products at the right price for your market.</p>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>info@muco.in</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 12345 67890</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">🏢</div>
+            <div>
+              <h4>Registered Office</h4>
+              <p>J. B. Enterprises<br>Mumbai, Maharashtra, India</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">⏰</div>
+            <div>
+              <h4>Business Hours</h4>
+              <p>Mon – Sat: 10:00 AM – 7:00 PM IST</p>
+            </div>
+          </div>
+          <div style="margin-top:auto;padding-top:var(--space-6);border-top:1px solid rgba(255,255,255,0.1);">
+            <p style="font-size:var(--font-size-xs);color:rgba(255,255,255,0.4);">Also available on</p>
+            <div style="display:flex;gap:var(--space-4);margin-top:var(--space-3);">
+              <span class="product-feature-tag" style="background:rgba(255,255,255,0.08);color:rgba(255,255,255,0.7);">Amazon</span>
+              <span class="product-feature-tag" style="background:rgba(255,255,255,0.08);color:rgba(255,255,255,0.7);">Flipkart</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner" id="cta">
+    <div class="container reveal">
+      <h2>Prefer a Quick Call?</h2>
+      <p>Our B2B team is available Mon–Sat, 10 AM – 7 PM IST. Call us directly for immediate assistance.</p>
+      <a href="tel:+911234567890" class="btn btn-lg">Call +91 12345 67890</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">MU<span>CO</span></a>
+          <p>Affordable, reliable consumer electronics — proudly made in India by J. B. Enterprises.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="usp.html">Why Muco</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products.html">LED Televisions</a></li>
+            <li><a href="products.html">Smart TVs</a></li>
+            <li><a href="products.html">Air Conditioners</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="contact.html">Bulk Inquiry</a></li>
+            <li><a href="mailto:info@muco.in">info@muco.in</a></li>
+            <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Muco — A brand of J. B. Enterprises. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(l => l.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    // Simple form submission handler
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = '✓ Inquiry Submitted!';
+        btn.style.background = '#22c55e';
+        btn.style.borderColor = '#22c55e';
+      }, 1200);
+    });
+
+    const revealEls = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
